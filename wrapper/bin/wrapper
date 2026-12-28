@@ -6796,7 +6796,7 @@ case "$1" in
             do_exec "CC" "${cc_words[@]}" "${outargs[@]}"
         fi
         ;;
-    (*/clang)
+    (*/clang|*/clang-*)
         if [[ "$2" != "-cc1" ]]; then
             # $2 is always "-cc1" because clang does not support "-wrapper". So we only
             # get to this point in the present script on a bona-fide cc1 command.
